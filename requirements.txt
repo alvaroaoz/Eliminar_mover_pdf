@@ -1,0 +1,3 @@
+PyMuPDF>=1.23.0
+pikepdf>=8.0.0
+PyQt5>=5.15.0
